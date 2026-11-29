@@ -75,9 +75,10 @@ explains flags and recommends next actions.
 ## Open source contributions
 
 - **[pyrefly #5421](https://github.com/meta/pyrefly/pull/5421)** *(accepted, landed in `main`)* —
-  Added numpydoc `Parameters` / `Other Parameters` parsing to hover and signature
-  help, including multiple parameter names, `*args` / `**kwargs`, defaults, and
-  multi-line descriptions. Reviewed and landed through Meta's Phabricator workflow
+  Implemented numpydoc `Parameters` / `Other Parameters` parsing **in Rust** for
+  hover and signature help, including multiple parameter names, `*args` /
+  `**kwargs`, defaults, and multi-line descriptions. Reviewed and landed through
+  Meta's Phabricator workflow
   ([landed commit](https://github.com/meta/pyrefly/commit/4e8e31ac7af11417c839042db9c4e684548b5b43)).
 - **[kedro-viz #2771](https://github.com/kedro-org/kedro-viz/pull/2771)** *(merged)* —
   Extended dataset stats to dictionaries of DataFrames, covering
@@ -95,7 +96,7 @@ and the **[Hirujan-R R-universe](https://hirujan-r.r-universe.dev)** registry.
 
 ## Toolbox
 
-**Languages** — Python · R · TypeScript · Java · SQL
+**Languages** — Python · R · TypeScript · Java · Rust · SQL
 
 **ML & statistics** — PyTorch · scikit-learn · PyMC · LightGBM · XGBoost · SHAP · lifelines
 
