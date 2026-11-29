@@ -80,9 +80,8 @@ explains flags and recommends next actions.
   Backend, frontend, and regression tests.
 - **[Pact OS #690](https://github.com/TheVicky1/Pact_OS/pull/690)** *(merged)* —
   Social-jetlag and sleep-debt circadian phase-delay calculator, with 23 unit tests.
-- **[TrialFlow AI #1](https://github.com/Yashdani0406/TrialFlow_AI/pull/1)** and
-  **[#2](https://github.com/Yashdani0406/TrialFlow_AI/pull/2)** *(merged)* —
-  GitHub Actions CI and ingestion/embedding test coverage.
+- **TrialFlow AI** *(private collaboration)* —
+  Added a GitHub Actions CI workflow and ingestion/embedding test coverage.
 
 Maintainer of **[trialdiff](https://cran.r-project.org/package=trialdiff)** on CRAN
 and the **[Hirujan-R R-universe](https://hirujan-r.r-universe.dev)** registry.
