@@ -108,9 +108,9 @@ and the **[Hirujan-R R-universe](https://hirujan-r.r-universe.dev)** registry.
     <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Hirujan-R&show_icons=true&hide_rank=true&hide=stars&theme=default&bg_color=00000000&hide_border=true" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirujan-R&layout=compact&langs_count=8&theme=github_dark&bg_color=00000000&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirujan-R&layout=compact&langs_count=8&theme=default&bg_color=00000000&hide_border=true" />
-    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirujan-R&layout=compact&langs_count=8&theme=default&bg_color=00000000&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirujan-R&layout=compact&langs_count=8&exclude_repo=pyrefly,kedro-viz,kedro,Pact_OS&theme=github_dark&bg_color=00000000&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirujan-R&layout=compact&langs_count=8&exclude_repo=pyrefly,kedro-viz,kedro,Pact_OS&theme=default&bg_color=00000000&hide_border=true" />
+    <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hirujan-R&layout=compact&langs_count=8&exclude_repo=pyrefly,kedro-viz,kedro,Pact_OS&theme=default&bg_color=00000000&hide_border=true" />
   </picture>
 </p>
 
